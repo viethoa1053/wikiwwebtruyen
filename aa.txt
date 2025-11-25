@@ -1,0 +1,1429 @@
+[AutoSolverController] 🔄 Starting REPLAY: Level 17
+UnityEngine.Debug:Log (object)
+AutoSolverController:OnReplayClicked () (at Assets/BusCrazy/Sctipts/GamePlay/AutoSolverController.cs:398)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs:530)
+
+[TestStorage] ✅ Loaded: Level17_2runs_20251021_151357.json
+UnityEngine.Debug:Log (object)
+AutoTesting.TestStorage:LoadLatest (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Data/TestData.cs:161)
+AutoTesting.TestRunner:StartReplay (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:258)
+AutoSolverController:OnReplayClicked () (at Assets/BusCrazy/Sctipts/GamePlay/AutoSolverController.cs:409)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs:530)
+
+[TestRunner] ========== REPLAY DEBUG ==========
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner:StartReplay (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:265)
+AutoSolverController:OnReplayClicked () (at Assets/BusCrazy/Sctipts/GamePlay/AutoSolverController.cs:409)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs:530)
+
+[TestRunner] Level: 17
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner:StartReplay (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:266)
+AutoSolverController:OnReplayClicked () (at Assets/BusCrazy/Sctipts/GamePlay/AutoSolverController.cs:409)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs:530)
+
+[TestRunner] Total Runs: 2
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner:StartReplay (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:267)
+AutoSolverController:OnReplayClicked () (at Assets/BusCrazy/Sctipts/GamePlay/AutoSolverController.cs:409)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs:530)
+
+[TestRunner] Batch ID: 7447bad7-74b9-4e78-ba5d-c1074e04c0d4
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner:StartReplay (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:268)
+AutoSolverController:OnReplayClicked () (at Assets/BusCrazy/Sctipts/GamePlay/AutoSolverController.cs:409)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs:530)
+
+[TestRunner] Run 1: 41 steps, Win=True
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner:StartReplay (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:273)
+AutoSolverController:OnReplayClicked () (at Assets/BusCrazy/Sctipts/GamePlay/AutoSolverController.cs:409)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs:530)
+
+  Step 1: Turn=11, Color=DarkBlue
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner:StartReplay (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:278)
+AutoSolverController:OnReplayClicked () (at Assets/BusCrazy/Sctipts/GamePlay/AutoSolverController.cs:409)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs:530)
+
+  Step 2: Turn=1, Color=DarkBlue
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner:StartReplay (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:278)
+AutoSolverController:OnReplayClicked () (at Assets/BusCrazy/Sctipts/GamePlay/AutoSolverController.cs:409)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs:530)
+
+  Step 3: Turn=2, Color=Yellow
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner:StartReplay (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:278)
+AutoSolverController:OnReplayClicked () (at Assets/BusCrazy/Sctipts/GamePlay/AutoSolverController.cs:409)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs:530)
+
+[TestRunner] Run 2: 40 steps, Win=True
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner:StartReplay (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:273)
+AutoSolverController:OnReplayClicked () (at Assets/BusCrazy/Sctipts/GamePlay/AutoSolverController.cs:409)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs:530)
+
+  Step 1: Turn=6, Color=DarkBlue
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner:StartReplay (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:278)
+AutoSolverController:OnReplayClicked () (at Assets/BusCrazy/Sctipts/GamePlay/AutoSolverController.cs:409)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs:530)
+
+  Step 2: Turn=2, Color=Yellow
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner:StartReplay (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:278)
+AutoSolverController:OnReplayClicked () (at Assets/BusCrazy/Sctipts/GamePlay/AutoSolverController.cs:409)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs:530)
+
+  Step 3: Turn=8, Color=Green
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner:StartReplay (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:278)
+AutoSolverController:OnReplayClicked () (at Assets/BusCrazy/Sctipts/GamePlay/AutoSolverController.cs:409)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs:530)
+
+[TestRunner] ====================================
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner:StartReplay (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:282)
+AutoSolverController:OnReplayClicked () (at Assets/BusCrazy/Sctipts/GamePlay/AutoSolverController.cs:409)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs:530)
+
+[TestRunner] Replaying run 1/2
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:308)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+AutoTesting.TestRunner:StartReplay (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:288)
+AutoSolverController:OnReplayClicked () (at Assets/BusCrazy/Sctipts/GamePlay/AutoSolverController.cs:409)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs:530)
+
+[TestRunner] 🛑 Ending previous game...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:313)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+AutoTesting.TestRunner:StartReplay (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:288)
+AutoSolverController:OnReplayClicked () (at Assets/BusCrazy/Sctipts/GamePlay/AutoSolverController.cs:409)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs:530)
+
+<color=blue>End Game</color>
+UnityEngine.Debug:Log (object)
+GameDevelopmentKit.Scripts.WDDebug:Log (string) (at Assets/GameDevelopmentKit/Scripts/WDDebug.cs:11)
+GameController:EndGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:638)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:314)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+AutoTesting.TestRunner:StartReplay (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:288)
+AutoSolverController:OnReplayClicked () (at Assets/BusCrazy/Sctipts/GamePlay/AutoSolverController.cs:409)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs:530)
+
+<color=green>Lose Game</color>
+UnityEngine.Debug:Log (object)
+GameDevelopmentKit.Scripts.WDDebug:Log (string) (at Assets/GameDevelopmentKit/Scripts/WDDebug.cs:11)
+GameController:OnLoseGame () (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:677)
+GameController:EndGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:651)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:314)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+AutoTesting.TestRunner:StartReplay (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:288)
+AutoSolverController:OnReplayClicked () (at Assets/BusCrazy/Sctipts/GamePlay/AutoSolverController.cs:409)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs:530)
+
+Event: level_failed: level = 17, totalUsedBoosterSort = 0, totalUsedBoosterShuffle = 0, totalUsedBoosterVipSlot = 0, totalUsedRewardSlot = 0, countRevive = 0, peopleLeft = 200, carLeft = 29
+UnityEngine.Debug:Log (object)
+GameDevelopmentKit.Scripts.WDDebug:Log (string) (at Assets/GameDevelopmentKit/Scripts/WDDebug.cs:11)
+GameAnalytics:LogLevelFail (int,int,int,int,int,int,int,int) (at Assets/BusCrazy/Sctipts/GameAnalytics.cs:137)
+GameController:EndGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:652)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:314)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+AutoTesting.TestRunner:StartReplay (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:288)
+AutoSolverController:OnReplayClicked () (at Assets/BusCrazy/Sctipts/GamePlay/AutoSolverController.cs:409)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs:530)
+
+Event: level_end: level = 17, playtimeSession = 142, duration = 13, coins = 28112, pass = False
+UnityEngine.Debug:Log (object)
+GameDevelopmentKit.Scripts.WDDebug:Log (string) (at Assets/GameDevelopmentKit/Scripts/WDDebug.cs:11)
+GameAnalytics:LogLevelEnd (int,int,int,int,bool) (at Assets/BusCrazy/Sctipts/GameAnalytics.cs:121)
+GameController:EndGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:654)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:314)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+AutoTesting.TestRunner:StartReplay (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:288)
+AutoSolverController:OnReplayClicked () (at Assets/BusCrazy/Sctipts/GamePlay/AutoSolverController.cs:409)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs:530)
+
+[TestRunner] 🎮 Starting game for run 1...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:324)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+Property: level_max: 17
+UnityEngine.Debug:Log (object)
+GameDevelopmentKit.Scripts.WDDebug:Log (string) (at Assets/GameDevelopmentKit/Scripts/WDDebug.cs:11)
+GameAnalytics:LogFirebaseMaxLevelProperty (single) (at Assets/BusCrazy/Sctipts/GameAnalytics.cs:186)
+SystemData:set_Level (int) (at Assets/BusCrazy/Sctipts/Common/SystemData.cs:76)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:325)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+load data with path SO/Levels/Level_17
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:52)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[LevelManager] === COLORS FROM SO FILE ===
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:56)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 0: Turn=1, Color=DarkBlue
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 1: Turn=2, Color=Yellow
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 2: Turn=3, Color=Green
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 3: Turn=4, Color=Police
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 4: Turn=5, Color=Red
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 5: Turn=6, Color=DarkBlue
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 6: Turn=7, Color=Yellow
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 7: Turn=8, Color=Green
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 8: Turn=9, Color=DarkBlue
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 9: Turn=10, Color=Yellow
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 10: Turn=11, Color=DarkBlue
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 11: Turn=12, Color=Red
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 12: Turn=13, Color=Yellow
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 13: Turn=14, Color=Red
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 14: Turn=15, Color=Yellow
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 15: Turn=16, Color=Purple
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 16: Turn=17, Color=Red
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 17: Turn=18, Color=Green
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 18: Turn=19, Color=Yellow
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 19: Turn=20, Color=Red
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 20: Turn=21, Color=Green
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 21: Turn=22, Color=Purple
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 22: Turn=23, Color=Red
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 23: Turn=24, Color=DarkBlue
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 24: Turn=25, Color=Yellow
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 25: Turn=26, Color=Yellow
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 26: Turn=27, Color=DarkBlue
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 27: Turn=28, Color=Purple
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+  Car 28: Turn=29, Color=Yellow
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:60)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[LevelManager] ================================
+UnityEngine.Debug:Log (object)
+LevelManager:LoadElement (int) (at Assets/BusCrazy/Sctipts/GamePlay/LevelManager.cs:62)
+GameController:LoadLevel (int) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:121)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:220)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+height: 50, anchorMin: (0.00, 0.00), anchorMax: (1.00, 0.00), ScreenHeight: 862, heightCanvas: 1920, sizeDelta: (0.00, 5.00), percentHeight: 0.05800464, anchoredPosition: (0.00, 116.37)
+UnityEngine.Debug:Log (object)
+CheckBanner:UpdateRect (single) (at Assets/BusCrazy/Sctipts/Common/CheckBanner.cs:34)
+CheckBanner:OnEnable () (at Assets/BusCrazy/Sctipts/Common/CheckBanner.cs:13)
+GameDevelopmentKit.Scripts.BaseBox:Show () (at Assets/GameDevelopmentKit/Scripts/BaseBox.cs:55)
+GameCanvas:Show () (at Assets/BusCrazy/Sctipts/UI/GameCanvas.cs:107)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:224)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+Event: popup_appear: name = game_play, screenName = Game
+UnityEngine.Debug:Log (object)
+GameDevelopmentKit.Scripts.WDDebug:Log (string) (at Assets/GameDevelopmentKit/Scripts/WDDebug.cs:11)
+GameAnalytics:LogPopupAppear (string,string) (at Assets/BusCrazy/Sctipts/GameAnalytics.cs:146)
+GameDevelopmentKit.Scripts.BaseBox:Show () (at Assets/GameDevelopmentKit/Scripts/BaseBox.cs:63)
+GameCanvas:Show () (at Assets/BusCrazy/Sctipts/UI/GameCanvas.cs:107)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:224)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+Property: last_scenario: game_play
+UnityEngine.Debug:Log (object)
+GameDevelopmentKit.Scripts.WDDebug:Log (string) (at Assets/GameDevelopmentKit/Scripts/WDDebug.cs:11)
+GameAnalytics:LogFirebaseLastScenariosProperty (string) (at Assets/BusCrazy/Sctipts/GameAnalytics.cs:176)
+GameAnalytics:LogPopupAppear (string,string) (at Assets/BusCrazy/Sctipts/GameAnalytics.cs:147)
+GameDevelopmentKit.Scripts.BaseBox:Show () (at Assets/GameDevelopmentKit/Scripts/BaseBox.cs:63)
+GameCanvas:Show () (at Assets/BusCrazy/Sctipts/UI/GameCanvas.cs:107)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:224)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+Event: level_start: level = 17, playtimeSession = 143, countLevelPlayed = 72
+UnityEngine.Debug:Log (object)
+GameDevelopmentKit.Scripts.WDDebug:Log (string) (at Assets/GameDevelopmentKit/Scripts/WDDebug.cs:11)
+GameAnalytics:LogLevelStart (int,int,int) (at Assets/BusCrazy/Sctipts/GameAnalytics.cs:100)
+GameController:PlayGame (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:268)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:326)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:367)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+═══════════════════════════════════
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:368)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 📍 Run 1 - Step 1/41
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:369)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Expected: Turn=11, Color=DarkBlue, Passengers=0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:370)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+═══════════════════════════════════
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:371)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ⏸️ Waiting for complete idle...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<WaitForIdle>d__39:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:503)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Complete idle after 15 consecutive frames (163 total frames)
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<WaitForIdle>d__39:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:628)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Car 11 found and validated: Color=DarkBlue, Pos=(0.86, 0.00, -10.70)
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner:FindCarByTurn (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:695)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Actual:   Turn=11, Color=DarkBlue, Passengers=0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:385)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 🔍 Step 1: PRE-CHECK before click...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:743)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Step 1: PRE-CHECK passed after 0.0s
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:796)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 📸 Step 1 BEFORE Click:
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:822)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Position: (0.86, 0.00, -10.70), IsMove: False, Passengers: 0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:823)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 🖱️ Step 1: Clicking car 11...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:831)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ⏳ Step 1: Validating action...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:846)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Step 1: Action DETECTED after 0.00s!
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:873)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   IsMove: False → True
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:874)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Moved: 5.855m
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:875)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Passengers: 0 → 0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:876)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Step 1 completed successfully
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:405)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:367)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+═══════════════════════════════════
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:368)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 📍 Run 1 - Step 2/41
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:369)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Expected: Turn=1, Color=DarkBlue, Passengers=0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:370)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+═══════════════════════════════════
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:371)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ⏸️ Waiting for complete idle...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<WaitForIdle>d__39:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:503)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Complete idle after 15 consecutive frames (89 total frames)
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<WaitForIdle>d__39:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:628)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Car 1 found and validated: Color=DarkBlue, Pos=(5.17, 0.00, -8.00)
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner:FindCarByTurn (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:695)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Actual:   Turn=1, Color=DarkBlue, Passengers=0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:385)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 🔍 Step 2: PRE-CHECK before click...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:743)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Step 2: PRE-CHECK passed after 0.0s
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:796)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 📸 Step 2 BEFORE Click:
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:822)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Position: (5.17, 0.00, -8.00), IsMove: False, Passengers: 0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:823)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 🖱️ Step 2: Clicking car 1...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:831)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ⏳ Step 2: Validating action...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:846)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Step 2: Action DETECTED after 0.00s!
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:873)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   IsMove: False → True
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:874)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Moved: 5.876m
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:875)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Passengers: 0 → 0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:876)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Step 2 completed successfully
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:405)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:367)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+═══════════════════════════════════
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:368)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 📍 Run 1 - Step 3/41
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:369)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Expected: Turn=2, Color=Yellow, Passengers=0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:370)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+═══════════════════════════════════
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:371)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ⏸️ Waiting for complete idle...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<WaitForIdle>d__39:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:503)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Complete idle after 15 consecutive frames (14 total frames)
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<WaitForIdle>d__39:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:628)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Car 2 found and validated: Color=Yellow, Pos=(-6.27, 0.00, -8.49)
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner:FindCarByTurn (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:695)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Actual:   Turn=2, Color=Yellow, Passengers=0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:385)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 🔍 Step 3: PRE-CHECK before click...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:743)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Step 3: PRE-CHECK passed after 0.0s
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:796)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 📸 Step 3 BEFORE Click:
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:822)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Position: (-6.27, 0.00, -8.49), IsMove: False, Passengers: 0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:823)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 🖱️ Step 3: Clicking car 2...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:831)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ⏳ Step 3: Validating action...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:846)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Step 3: Action DETECTED after 0.00s!
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:873)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   IsMove: False → True
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:874)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Moved: 6.036m
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:875)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Passengers: 0 → 0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:876)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Step 3 completed successfully
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:405)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:367)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+═══════════════════════════════════
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:368)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 📍 Run 1 - Step 4/41
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:369)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Expected: Turn=3, Color=Green, Passengers=0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:370)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+═══════════════════════════════════
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:371)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ⏸️ Waiting for complete idle...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<WaitForIdle>d__39:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:503)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Complete idle after 15 consecutive frames (14 total frames)
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<WaitForIdle>d__39:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:628)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Car 3 found and validated: Color=Green, Pos=(4.18, 0.00, -0.25)
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner:FindCarByTurn (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:695)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Actual:   Turn=3, Color=Green, Passengers=0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:385)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 🔍 Step 4: PRE-CHECK before click...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:743)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Step 4: PRE-CHECK passed after 0.0s
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:796)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 📸 Step 4 BEFORE Click:
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:822)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Position: (4.18, 0.00, -0.25), IsMove: False, Passengers: 0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:823)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 🖱️ Step 4: Clicking car 3...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:831)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+Event: popup_appear: name = popup_text, screenName = Game
+UnityEngine.Debug:Log (object)
+GameDevelopmentKit.Scripts.WDDebug:Log (string) (at Assets/GameDevelopmentKit/Scripts/WDDebug.cs:11)
+GameAnalytics:LogPopupAppear (string,string) (at Assets/BusCrazy/Sctipts/GameAnalytics.cs:146)
+GameDevelopmentKit.Scripts.BaseBox:Show () (at Assets/GameDevelopmentKit/Scripts/BaseBox.cs:63)
+SDK.Scripts.GameUI.Popup.PopupText:Show () (at Assets/BusCrazy/Sctipts/UI/PopupText.cs:31)
+GameController:IncreaseParkingBusy () (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:756)
+GameController:ParkingLotAdd (CarMovement) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:736)
+CarMovement:Move () (at Assets/BusCrazy/Sctipts/GamePlay/CarMovement.cs:232)
+GameController:PlayerTouchBus (BaseCar) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:707)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:832)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+Property: last_scenario: popup_text
+UnityEngine.Debug:Log (object)
+GameDevelopmentKit.Scripts.WDDebug:Log (string) (at Assets/GameDevelopmentKit/Scripts/WDDebug.cs:11)
+GameAnalytics:LogFirebaseLastScenariosProperty (string) (at Assets/BusCrazy/Sctipts/GameAnalytics.cs:176)
+GameAnalytics:LogPopupAppear (string,string) (at Assets/BusCrazy/Sctipts/GameAnalytics.cs:147)
+GameDevelopmentKit.Scripts.BaseBox:Show () (at Assets/GameDevelopmentKit/Scripts/BaseBox.cs:63)
+SDK.Scripts.GameUI.Popup.PopupText:Show () (at Assets/BusCrazy/Sctipts/UI/PopupText.cs:31)
+GameController:IncreaseParkingBusy () (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:756)
+GameController:ParkingLotAdd (CarMovement) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:736)
+CarMovement:Move () (at Assets/BusCrazy/Sctipts/GamePlay/CarMovement.cs:232)
+GameController:PlayerTouchBus (BaseCar) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:707)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:832)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ⏳ Step 4: Validating action...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:846)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Step 4: Action DETECTED after 0.00s!
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:873)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   IsMove: False → True
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:874)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Moved: 6.440m
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:875)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Passengers: 0 → 0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:876)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Step 4 completed successfully
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:405)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:367)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+═══════════════════════════════════
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:368)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 📍 Run 1 - Step 5/41
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:369)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Expected: Turn=7, Color=Yellow, Passengers=0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:370)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+═══════════════════════════════════
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:371)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ⏸️ Waiting for complete idle...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<WaitForIdle>d__39:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:503)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Complete idle after 15 consecutive frames (41 total frames)
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<WaitForIdle>d__39:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:628)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Car 7 found and validated: Color=Yellow, Pos=(-1.72, 0.00, 2.95)
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner:FindCarByTurn (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:695)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Actual:   Turn=7, Color=Yellow, Passengers=0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:385)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 🔍 Step 5: PRE-CHECK before click...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:743)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Step 5: PRE-CHECK passed after 0.0s
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:796)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 📸 Step 5 BEFORE Click:
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:822)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Position: (-1.72, 0.00, 2.95), IsMove: False, Passengers: 0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:823)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 🖱️ Step 5: Clicking car 7...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:831)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+Event: popup_appear: name = popup_text, screenName = Game
+UnityEngine.Debug:Log (object)
+GameDevelopmentKit.Scripts.WDDebug:Log (string) (at Assets/GameDevelopmentKit/Scripts/WDDebug.cs:11)
+GameAnalytics:LogPopupAppear (string,string) (at Assets/BusCrazy/Sctipts/GameAnalytics.cs:146)
+GameDevelopmentKit.Scripts.BaseBox:Show () (at Assets/GameDevelopmentKit/Scripts/BaseBox.cs:63)
+SDK.Scripts.GameUI.Popup.PopupText:Show () (at Assets/BusCrazy/Sctipts/UI/PopupText.cs:31)
+GameController:IncreaseParkingBusy () (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:756)
+GameController:ParkingLotAdd (CarMovement) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:736)
+CarMovement:Move () (at Assets/BusCrazy/Sctipts/GamePlay/CarMovement.cs:232)
+GameController:PlayerTouchBus (BaseCar) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:707)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:832)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+Property: last_scenario: popup_text
+UnityEngine.Debug:Log (object)
+GameDevelopmentKit.Scripts.WDDebug:Log (string) (at Assets/GameDevelopmentKit/Scripts/WDDebug.cs:11)
+GameAnalytics:LogFirebaseLastScenariosProperty (string) (at Assets/BusCrazy/Sctipts/GameAnalytics.cs:176)
+GameAnalytics:LogPopupAppear (string,string) (at Assets/BusCrazy/Sctipts/GameAnalytics.cs:147)
+GameDevelopmentKit.Scripts.BaseBox:Show () (at Assets/GameDevelopmentKit/Scripts/BaseBox.cs:63)
+SDK.Scripts.GameUI.Popup.PopupText:Show () (at Assets/BusCrazy/Sctipts/UI/PopupText.cs:31)
+GameController:IncreaseParkingBusy () (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:756)
+GameController:ParkingLotAdd (CarMovement) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:736)
+CarMovement:Move () (at Assets/BusCrazy/Sctipts/GamePlay/CarMovement.cs:232)
+GameController:PlayerTouchBus (BaseCar) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:707)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:832)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ⏳ Step 5: Validating action...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:846)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Step 5: Action DETECTED after 0.00s!
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:873)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   IsMove: False → True
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:874)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Moved: 5.319m
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:875)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Passengers: 0 → 0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:876)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Step 5 completed successfully
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:405)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:367)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+═══════════════════════════════════
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:368)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 📍 Run 1 - Step 6/41
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:369)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Expected: Turn=4, Color=Police, Passengers=0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:370)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+═══════════════════════════════════
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:371)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ⏸️ Waiting for complete idle...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<WaitForIdle>d__39:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:503)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Complete idle after 15 consecutive frames (14 total frames)
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<WaitForIdle>d__39:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:628)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Car 4 found and validated: Color=Police, Pos=(3.30, 0.00, -10.10)
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner:FindCarByTurn (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:695)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Actual:   Turn=4, Color=Police, Passengers=0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:385)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 🔍 Step 6: PRE-CHECK before click...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:743)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Step 6: PRE-CHECK passed after 0.0s
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:796)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 📸 Step 6 BEFORE Click:
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:822)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Position: (3.30, 0.00, -10.10), IsMove: False, Passengers: 0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:823)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 🖱️ Step 6: Clicking car 4...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:831)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ⏳ Step 6: Validating action...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:846)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Step 6: Action DETECTED after 0.00s!
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:873)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   IsMove: False → True
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:874)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Moved: 6.418m
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:875)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Passengers: 0 → 0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:876)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Step 6 completed successfully
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:405)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:367)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+═══════════════════════════════════
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:368)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 📍 Run 1 - Step 7/41
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:369)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Expected: Turn=9, Color=DarkBlue, Passengers=0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:370)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+═══════════════════════════════════
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:371)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ⏸️ Waiting for complete idle...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<WaitForIdle>d__39:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:503)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+Property: total_coins: 28113
+UnityEngine.Debug:Log (object)
+GameDevelopmentKit.Scripts.WDDebug:Log (string) (at Assets/GameDevelopmentKit/Scripts/WDDebug.cs:11)
+GameAnalytics:LogFirebaseTotalCoinProperty (int) (at Assets/BusCrazy/Sctipts/GameAnalytics.cs:171)
+SystemData:set_Coin (int) (at Assets/BusCrazy/Sctipts/Common/SystemData.cs:92)
+PoliceCar:OnAddPassengerIntoCar (BaseCar,int,UnityEngine.Vector3) (at Assets/BusCrazy/Sctipts/GamePlay/PoliceCar.cs:19)
+CarMovement:set_CountPassengerInBus (int) (at Assets/BusCrazy/Sctipts/GamePlay/CarMovement.cs:66)
+CarMovement:SetPassengerIntoBus (Passenger) (at Assets/BusCrazy/Sctipts/GamePlay/CarMovement.cs:130)
+Passenger/<>c__DisplayClass29_0:<MoveToBus>b__0 () (at Assets/BusCrazy/Sctipts/GamePlay/Passenger.cs:135)
+Passenger:OnFinishPointTarget () (at Assets/BusCrazy/Sctipts/GamePlay/Passenger.cs:207)
+Passenger:OnMovement () (at Assets/BusCrazy/Sctipts/GamePlay/Passenger.cs:186)
+Passenger/<IEMove>d__31:MoveNext () (at Assets/BusCrazy/Sctipts/GamePlay/Passenger.cs:170)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Complete idle after 15 consecutive frames (133 total frames)
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<WaitForIdle>d__39:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:628)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Car 9 found and validated: Color=DarkBlue, Pos=(-2.58, 0.00, 0.25)
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner:FindCarByTurn (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:695)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Actual:   Turn=9, Color=DarkBlue, Passengers=0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:385)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 🔍 Step 7: PRE-CHECK before click...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:743)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Step 7: PRE-CHECK passed after 0.0s
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:796)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 📸 Step 7 BEFORE Click:
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:822)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Position: (-2.58, 0.00, 0.25), IsMove: False, Passengers: 0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:823)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 🖱️ Step 7: Clicking car 9...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:831)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ⏳ Step 7: Validating action...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:846)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Step 7: Action DETECTED after 0.00s!
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:873)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   IsMove: False → True
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:874)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Moved: 6.961m
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:875)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Passengers: 0 → 0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:876)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+<color=red>Game failed</color>
+UnityEngine.Debug:Log (object)
+GameDevelopmentKit.Scripts.WDDebug:Log (string) (at Assets/GameDevelopmentKit/Scripts/WDDebug.cs:11)
+GameController:FailGame () (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:576)
+GameController:CheckFailGame () (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:570)
+GameController:CheckFirstPassenger () (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:555)
+GameController:BusEnteredParkingLot (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:495)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+BusParking:set_Car (BaseCar) (at Assets/BusCrazy/Sctipts/GamePlay/BusParking.cs:26)
+CarMovement:EnteredParkingLot (BusParking) (at Assets/BusCrazy/Sctipts/GamePlay/CarMovement.cs:429)
+CarMovement/<>c__DisplayClass70_0:<MoveToParkingLot>b__1 () (at Assets/BusCrazy/Sctipts/GamePlay/CarMovement.cs:413)
+CarMovement:OnFinishPointTarget () (at Assets/BusCrazy/Sctipts/GamePlay/CarMovement.cs:302)
+CarMovement:OnMovement () (at Assets/BusCrazy/Sctipts/GamePlay/CarMovement.cs:282)
+CarMovement/<IEMove>d__54:MoveNext () (at Assets/BusCrazy/Sctipts/GamePlay/CarMovement.cs:143)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[GameController] 🔄 REPLAY MODE - Skipping fail popup
+UnityEngine.Debug:Log (object)
+GameController:FailGame () (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:582)
+GameController:CheckFailGame () (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:570)
+GameController:CheckFirstPassenger () (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:555)
+GameController:BusEnteredParkingLot (object) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:495)
+GameDevelopmentKit.Scripts.EventDispatcher:PostEvent (GameDevelopmentKit.Scripts.EventID,object) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:122)
+GameDevelopmentKit.Scripts.EventDispatcherExtension:PostEvent (UnityEngine.MonoBehaviour,GameDevelopmentKit.Scripts.EventID) (at Assets/GameDevelopmentKit/Scripts/EventDispatcher.cs:177)
+BusParking:set_Car (BaseCar) (at Assets/BusCrazy/Sctipts/GamePlay/BusParking.cs:26)
+CarMovement:EnteredParkingLot (BusParking) (at Assets/BusCrazy/Sctipts/GamePlay/CarMovement.cs:429)
+CarMovement/<>c__DisplayClass70_0:<MoveToParkingLot>b__1 () (at Assets/BusCrazy/Sctipts/GamePlay/CarMovement.cs:413)
+CarMovement:OnFinishPointTarget () (at Assets/BusCrazy/Sctipts/GamePlay/CarMovement.cs:302)
+CarMovement:OnMovement () (at Assets/BusCrazy/Sctipts/GamePlay/CarMovement.cs:282)
+CarMovement/<IEMove>d__54:MoveNext () (at Assets/BusCrazy/Sctipts/GamePlay/CarMovement.cs:143)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Step 7 completed successfully
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:405)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:367)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+═══════════════════════════════════
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:368)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 📍 Run 1 - Step 8/41
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:369)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Expected: Turn=12, Color=Red, Passengers=0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:370)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+═══════════════════════════════════
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:371)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ⏸️ Waiting for complete idle...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<WaitForIdle>d__39:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:503)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Complete idle after 15 consecutive frames (14 total frames)
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<WaitForIdle>d__39:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:628)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Car 12 found and validated: Color=Red, Pos=(-3.15, 0.00, -10.39)
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner:FindCarByTurn (int) (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:695)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Actual:   Turn=12, Color=Red, Passengers=0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ReplayRoutine>d__36:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:385)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 🔍 Step 8: PRE-CHECK before click...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:743)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ✅ Step 8: PRE-CHECK passed after 0.0s
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:796)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 📸 Step 8 BEFORE Click:
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:822)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+   Position: (-3.15, 0.00, -10.39), IsMove: False, Passengers: 0
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:823)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] 🖱️ Step 8: Clicking car 12...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:831)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+Not find bus parking
+UnityEngine.Debug:Log (object)
+GameDevelopmentKit.Scripts.WDDebug:Log (string) (at Assets/GameDevelopmentKit/Scripts/WDDebug.cs:11)
+CarMovement:Move () (at Assets/BusCrazy/Sctipts/GamePlay/CarMovement.cs:240)
+GameController:PlayerTouchBus (BaseCar) (at Assets/BusCrazy/Sctipts/GamePlay/GameController.cs:707)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:832)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+[TestRunner] ⏳ Step 8: Validating action...
+UnityEngine.Debug:Log (object)
+AutoTesting.TestRunner/<ClickCarWithValidation>d__43:MoveNext () (at Assets/BusCrazy/Sctipts/AutoTesting/Core/TestRunner.cs:846)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+

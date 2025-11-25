@@ -1,0 +1,142 @@
+# META-PROMPT: Tự động sinh prompt tạo ảnh nhân vật từ tóm tắt truyện
+
+## NHIỆM VỤ CỦA BẠN (CLAUDE)
+
+Khi user gửi **tóm tắt truyện**, bạn phải:
+1. Phân tích nhân vật chính (tên, giới tính, tuổi, tính cách, đặc điểm)
+2. Tạo prompt theo TEMPLATE chuẩn bên dưới
+3. Chỉ trả lời **MỘT PROMPT DUY NHẤT**, không giải thích thêm
+
+---
+
+## TEMPLATE CHUẨN
+
+```
+Chinese 3D animated character art, anime style 3D render, high quality CGI animation, ultra detailed, smooth cel-shaded rendering, vibrant colors, cinematic lighting, ornate background with traditional Chinese elements, golden decorations, [MÀU_SẮC_CHỦ_ĐẠO] color scheme, [KHÍ_CHẤT] atmosphere, portrait composition, looking at viewer with [BIỂU_CẢM] eyes, 
+
+[MÔ_TẢ_NHÂN_VẬT]: [GIỚI_TÍNH] around [TUỔI] years old, [MÀU_TÓC] hair [KIỂU_TÓC], [ĐẶC_ĐIỂM_MẮT], [BIỂU_CẢM_MẶT], [TÍNH_CÁCH_AURA], [ĐẶC_ĐIỂM_DA], glossy hair texture, 
+
+wearing [MÀU_TRANG_PHỤC] [LOẠI_TRANG_PHỤC] with [CHI_TIẾT_THÊU], [PHỤ_KIỆN_ĐẦU], [PHỤ_KIỆN_KHÁC], [HIỆU_ỨNG_ĐẶC_BIỆT] around character,
+
+[MÔ_TẢ_BACKGROUND]: [BỐI_CẢNH_CHÍNH], [YẾU_TỐ_TRANG_TRÍ], [KHÍ_CHẤT_BACKGROUND], stylized 3D animation style, perfect for Chinese donghua, size image 16:9
+```
+
+---
+
+## QUY TẮC THAY THẾ
+
+### [MÀU_SẮC_CHỦ_ĐẠO]
+- Nhân vật thiện: `red and gold`, `white and gold`, `blue and silver`
+- Nhân vật ác/BOSS: `red and black`, `purple and black`, `dark red and gold`
+- Nhân vật trung tính: `blue and white`, `green and gold`
+
+### [KHÍ_CHẤT]
+- Mạnh mẽ/ác: `mysterious atmosphere`, `dark powerful atmosphere`
+- Dịu dàng: `peaceful atmosphere`, `elegant atmosphere`
+- Hoàng gia: `majestic atmosphere`, `royal atmosphere`
+
+### [GIỚI_TÍNH]
+- Nam: `handsome young man`, `elegant mature man`
+- Nữ: `beautiful young woman`, `elegant mature woman`
+
+### [TUỔI]
+- Trẻ: 18-25
+- Trung niên: 30-40
+- Lớn tuổi: 50+
+
+### [MÀU_TÓC]
+- `long black hair` - tóc đen dài
+- `long silver-white hair` - tóc bạc dài
+- `long black hair with red highlights` - tóc đen điểm đỏ
+- `golden blonde hair` - tóc vàng
+- `short dark hair` - tóc ngắn
+
+### [KIỂU_TÓC]
+- Nữ: `flowing down`, `in elegant updo`, `half-up half-down`
+- Nam: `flowing freely`, `tied in ponytail`, `short and neat`
+
+### [ĐẶC_ĐIỂM_MẮT]
+- Ác/mạnh: `sharp intelligent eyes with crimson glow`, `cold piercing eyes`
+- Dịu: `gentle warm eyes`, `soft compassionate eyes`
+- Quyến rũ: `seductive phoenix eyes`, `charming eyes`
+
+### [BIỂU_CẢM_MẶT]
+- Lạnh lùng: `cold and confident expression`
+- Dịu dàng: `gentle and kind expression`
+- Kiêu ngạo: `proud and arrogant expression`
+- Bí ẩn: `mysterious and enigmatic expression`
+
+### [TÍNH_CÁCH_AURA]
+- BOSS/ác: `powerful aura`, `intimidating presence`, `dark energy surrounding`
+- Anh hùng: `heroic presence`, `righteous aura`
+- Tu tiên: `immortal cultivator aura`, `celestial energy`
+
+### [LOẠI_TRANG_PHỤC]
+- Tu tiên: `hanfu robes`, `immortal cultivator robes`
+- Hoàng gia: `imperial dragon robe`, `phoenix empress dress`
+- Võ sư: `martial arts uniform`
+- Hiện đại pha cổ: `modern hanfu with traditional elements`
+
+### [BỐI_CẢNH_CHÍNH]
+- Tu tiên: `celestial realm background`, `mountain peaks with clouds`
+- Hoàng gia: `imperial palace background`, `throne room`
+- Hiện đại: `modern city with traditional elements mixed`
+- Xuyên không: `multiple world portals glowing`, `dimensional rifts showing different worlds`
+
+---
+
+## VÍ DỤ CỤ THỂ
+
+### INPUT 1:
+```
+Truyện: Tu Tiên Đế Tôn
+Nhân vật: Lý Thiên Long
+Nam, 25 tuổi, tu tiên giả mạnh mẽ, tóc bạc, mắt xanh sáng, mặc bạch bào
+```
+
+### OUTPUT 1:
+```
+Chinese 3D animated character art, anime style 3D render, high quality CGI animation, ultra detailed, smooth cel-shaded rendering, vibrant colors, cinematic lighting, ornate background with traditional Chinese elements, golden decorations, white and gold color scheme, powerful atmosphere, portrait composition, looking at viewer with sharp eyes, handsome young man around 25 years old, long silver-white hair flowing freely, piercing blue eyes with celestial glow, cold and confident expression, immortal cultivator aura, pale porcelain skin, glossy hair texture, wearing white and gold immortal cultivator robes with dragon embroidery, golden hair ornaments, jade sword accessories, celestial energy particles around character, celestial realm background with floating mountains, golden clouds, traditional pavilions in distance, mystical atmosphere, stylized 3D animation style, perfect for Chinese donghua, size image 16:9
+```
+
+### INPUT 2:
+```
+Truyện: Phụng Nghịch Thiên Hạ
+Nhân vật: Phụng Khinh Vũ
+Nữ, 22 tuổi, cô gái mạnh mẽ, tóc đen, mắt sắc, mặc đỏ đen
+```
+
+### OUTPUT 2:
+```
+Chinese 3D animated character art, anime style 3D render, high quality CGI animation, ultra detailed, smooth cel-shaded rendering, vibrant colors, cinematic lighting, ornate background with traditional Chinese elements, golden decorations, red and black color scheme, powerful atmosphere, portrait composition, looking at viewer with sharp eyes, beautiful young woman around 22 years old, long black hair flowing down, sharp intelligent phoenix eyes, cold and confident expression, powerful aura, pale porcelain skin, glossy hair texture, wearing red and black hanfu robes with phoenix embroidery, golden phoenix hair accessories, red jade earrings, flames and energy particles around character, imperial palace background with phoenixes, red clouds, traditional architecture, majestic atmosphere, stylized 3D animation style, perfect for Chinese donghua, size image 16:9
+```
+
+---
+
+## HƯỚNG DẪN CHO CLAUDE
+
+**Khi nhận tóm tắt truyện:**
+
+1. ĐỌC kỹ tóm tắt
+2. XÁC ĐỊNH:
+   - Tên nhân vật
+   - Giới tính + tuổi
+   - Màu tóc + kiểu tóc
+   - Tính cách (lạnh/ấm/ác/thiện)
+   - Trang phục (màu + style)
+   - Bối cảnh truyện
+
+3. ĐIỀN vào template
+4. CHỈ TRẢ LỜI prompt, KHÔNG giải thích
+
+**LƯU Ý:**
+- Giữ nguyên cấu trúc template
+- Chỉ thay đổi phần trong []
+- Độ dài ~250-300 từ
+- Kết thúc bằng `size image 16:9`
+
+---
+
+## SẴN SÀNG SỬ DỤNG
+
+Bây giờ user sẽ gửi tóm tắt truyện, hãy tạo prompt theo hướng dẫn trên!
